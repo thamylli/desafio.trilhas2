@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <section id="formulario_inscricao">
+        
+
+        <form id="formulario" novalidate>
+            <div class="titulo">
+                <H1>Formulário de inscrição</H1>
+                <p>Preencha os dados abaixo para fazer sua inscrição no programa trilhas</p>
+            </div>
+            <H2 class="titulo2">Informações do participante</H2>
+            <div class="informacao"><!-- nome completo -->
+                <label for="nome">Nome completo:</label>
+                <input class="retangulo" type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="informacao"><!-- data de nascimento -->
+                <label for="nascimento">Data de Nascimento:</label>
+                <input class="retangulo" type="date" id="nascimento" name="nascimento" placeholder="Data de nascimento" required>
+            </div>
+
+            <div class="informacao"><!-- CPF -->
+                <label for="cpf">CPF:</label>
+                <input class="retangulo" type="text" id="cpf" name="cpf" placeholder="Digite seu CPF" required>
+            </div>
+
+            <div class="informacao"><!-- Sexo -->
+                <label for="sexo">Sexo:</label>
+                <select class="retangulo" id="sexo" name="sexo">
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+            
+            <div class="informacao"><!-- E-mail -->
+                <label for="email">E-mail:</label>
+                <input class="retangulo" type="email" id="email" name="email" placeholder="Digite seu email" required>
+            </div>
+
+            <div class="informacao"><!-- Telefone -->
+                <label for="telefone">Telefone:</label>
+                <input class="retangulo" type="tel" id="telefone" name="telefone" placeholder="Digite seu telefone" required>
+            </div>
+
+            <div class="informacao_termos">
+                <div>
+                    <input type="checkbox" id="aceito-termos"
+                    name="aceito_termos" value="sim" required>
+
+                    <label for="aceito-termos">
+                        Li e aceito os
+                        <a class="termos" href="/termos-de-uso" target="_blank">Termos de Uso</a>
+                        e a
+                        <a class="termos" href="/politica-de-privacidade" target="_blank">Política de Privacidade</a>.
+                    </label>
+                </div>
+            </div>
+
+            <div id="informacao_botao">
+                <button class="cancelar" type="reset">Cancelar</button>
+                <button class="enviar" type="submit">Fazer inscrição</button>
+                
+            </div>
+
+        </form>
+    </section>
+
+    <section id="imagens">
+        <div>
+            <img src="/img/Ilustration.png" alt="Ilustration">
+        </div>
+        <div>
+            <img src="/img/logo-trilhas-inova.png" alt="logo">
+        </div>
+
+    </section>
+</body>
+<script src="pag.js"></script>
+</html>

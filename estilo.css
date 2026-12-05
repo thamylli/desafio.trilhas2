@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh; 
+  width: 100%;
+  display: flex;
+  font-family: Poppins, sans-serif;
+
+}
+#formulario_inscricao{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#formulario {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-right: 30px;
+  padding-left: 30px;
+}
+.titulo{
+    gap:20px;
+    font-size: 15px;
+}
+.titulo2{
+    gap:20px;
+    font-size: 20px;
+}
+.informacao {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #0000007f;
+}
+.retangulo {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  border: 1px solid #00000050;
+  padding: 0px 10px;
+}
+
+#imagens{
+    background-color: #2135A6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+.termos {
+    text-decoration: none;
+    color: #ed1e1e;
+}
+#informacao_botao{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancelar{
+    background-color: #ed1e1e00;
+    border: 1px solid #ed1e1e;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.enviar{
+    background-color: #ed1e1e;
+    border: 1px solid #ed1e1e;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.campo-invalido {
+    border: 1px solid #e53935 !important;
+    outline: none;
+}
+
+
+.mensagem-erro {
+    color: #e53935;
+    font-size: 12px;
+    margin-top: -2px;
+    display: block;
+}
+
+
+.retangulo:focus {
+    outline: none;
+    border-color: #2135A6;
+}
+
+
+.informacao {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #0000007f;
+}
+
+
+.informacao_termos .mensagem-erro {
+    margin-top: 5px;
+}
